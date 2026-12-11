@@ -1,14 +1,14 @@
 {
   "company_id": "coveragex",
   "display_name": "Coverage X",
-  "refreshed_at": "2026-12-10T01:36:04Z",
+  "refreshed_at": "2026-12-11T04:31:20Z",
   "observation_count": 16,
   "observations": [
     {
       "name": "Rate_10Y_UST",
-      "value": 5.01,
+      "value": 4.92,
       "unit": "%",
-      "as_of": "2026-12-08",
+      "as_of": "2026-12-09",
       "source": "FRED",
       "series_id": "DGS10",
       "url": "https://fred.stlouisfed.org/series/DGS10"
@@ -24,9 +24,9 @@
     },
     {
       "name": "Spread_10Y2Y",
-      "value": 0.14,
+      "value": 0.15,
       "unit": "%",
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "source": "FRED",
       "series_id": "T10Y2Y",
       "url": "https://fred.stlouisfed.org/series/T10Y2Y"
@@ -42,9 +42,9 @@
     },
     {
       "name": "CPI_UsedCarsTrucks",
-      "value": 180.768,
+      "value": 177.193,
       "unit": "index",
-      "as_of": "2026-10-01",
+      "as_of": "2026-11-01",
       "source": "FRED",
       "series_id": "CUUR0000SETA02",
       "url": "https://fred.stlouisfed.org/series/CUUR0000SETA02"
@@ -69,9 +69,9 @@
     },
     {
       "name": "Mort_30Y",
-      "value": 7.21,
+      "value": 7.23,
       "unit": "%",
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-10",
       "source": "FRED",
       "series_id": "MORTGAGE30US",
       "url": "https://fred.stlouisfed.org/series/MORTGAGE30US"
@@ -105,45 +105,45 @@
     },
     {
       "name": "AIZ_Price",
-      "value": 314.4200134277344,
+      "value": 305.7900085449219,
       "unit": "USD",
-      "as_of": "2026-12-08",
+      "as_of": "2026-12-10",
       "source": "Yahoo Finance",
       "series_id": "AIZ",
       "url": "https://finance.yahoo.com/quote/AIZ"
     },
     {
       "name": "ALLY_Price",
-      "value": 36.81999969482422,
+      "value": 35.54999923706055,
       "unit": "USD",
-      "as_of": "2026-12-08",
+      "as_of": "2026-12-10",
       "source": "Yahoo Finance",
       "series_id": "ALLY",
       "url": "https://finance.yahoo.com/quote/ALLY"
     },
     {
       "name": "KMX_Price",
-      "value": 50.86000061035156,
+      "value": 50.040000915527344,
       "unit": "USD",
-      "as_of": "2026-12-08",
+      "as_of": "2026-12-10",
       "source": "Yahoo Finance",
       "series_id": "KMX",
       "url": "https://finance.yahoo.com/quote/KMX"
     },
     {
       "name": "CACC_Price",
-      "value": 475.25,
+      "value": 458.0899963378906,
       "unit": "USD",
-      "as_of": "2026-12-08",
+      "as_of": "2026-12-10",
       "source": "Yahoo Finance",
       "series_id": "CACC",
       "url": "https://finance.yahoo.com/quote/CACC"
     },
     {
       "name": "COF_Price",
-      "value": 176.1699981689453,
+      "value": 170.0,
       "unit": "USD",
-      "as_of": "2026-12-08",
+      "as_of": "2026-12-10",
       "source": "Yahoo Finance",
       "series_id": "COF",
       "url": "https://finance.yahoo.com/quote/COF"
