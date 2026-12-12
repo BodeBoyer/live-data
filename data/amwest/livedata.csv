@@ -1,12 +1,12 @@
 # AmWest Funding Corporation live data
-# Refreshed: 2026-12-11T04:31:20Z
+# Refreshed: 2026-12-12T04:21:45Z
 # Observations: 27
 name,value,unit,source,series_id,as_of,url
-Rate_10Y_UST,4.92,%,FRED,DGS10,2026-12-09,https://fred.stlouisfed.org/series/DGS10
-Rate_2Y_UST,4.78,%,FRED,DGS2,2026-12-09,https://fred.stlouisfed.org/series/DGS2
-Rate_SOFR_ON,3.91,%,FRED,SOFR,2026-12-09,https://fred.stlouisfed.org/series/SOFR
-Rate_SOFR_30D,3.93703,%,FRED,SOFR30DAYAVG,2026-12-10,https://fred.stlouisfed.org/series/SOFR30DAYAVG
-Rate_FedFunds,3.89,%,FRED,DFF,2026-12-09,https://fred.stlouisfed.org/series/DFF
+Rate_10Y_UST,4.93,%,FRED,DGS10,2026-12-10,https://fred.stlouisfed.org/series/DGS10
+Rate_2Y_UST,4.78,%,FRED,DGS2,2026-12-10,https://fred.stlouisfed.org/series/DGS2
+Rate_SOFR_ON,4.15,%,FRED,SOFR,2026-12-10,https://fred.stlouisfed.org/series/SOFR
+Rate_SOFR_30D,3.94574,%,FRED,SOFR30DAYAVG,2026-12-11,https://fred.stlouisfed.org/series/SOFR30DAYAVG
+Rate_FedFunds,4.14,%,FRED,DFF,2026-12-10,https://fred.stlouisfed.org/series/DFF
 Mort_30Y,7.23,%,FRED,MORTGAGE30US,2026-12-10,https://fred.stlouisfed.org/series/MORTGAGE30US
 Mort_15Y,6.51,%,FRED,MORTGAGE15US,2026-12-10,https://fred.stlouisfed.org/series/MORTGAGE15US
 HouseStarts,1309.0,thsds,FRED,HOUST,2026-10-01,https://fred.stlouisfed.org/series/HOUST
@@ -15,13 +15,13 @@ NewHomeSales,701.0,thsds,FRED,HSN1F,2026-10-01,https://fred.stlouisfed.org/serie
 CaseShiller,346.8760409878,index,FRED,SPCS20RSA,2026-09-01,https://fred.stlouisfed.org/series/SPCS20RSA
 CPI_Headline,337.196,index,FRED,CPIAUCSL,2026-11-01,https://fred.stlouisfed.org/series/CPIAUCSL
 Unemp_Rate,4.0,%,FRED,UNRATE,2026-11-01,https://fred.stlouisfed.org/series/UNRATE
-RKT_Price,14.869999885559082,USD,Yahoo Finance,RKT,2026-12-10,https://finance.yahoo.com/quote/RKT
-UWMC_Price,1.0299999713897705,USD,Yahoo Finance,UWMC,2026-12-10,https://finance.yahoo.com/quote/UWMC
-PFSI_Price,58.599998474121094,USD,Yahoo Finance,PFSI,2026-12-10,https://finance.yahoo.com/quote/PFSI
-LDI_Price,0.38499999046325684,USD,Yahoo Finance,LDI,2026-12-10,https://finance.yahoo.com/quote/LDI
-VEL_Price,14.59000015258789,USD,Yahoo Finance,VEL,2026-12-10,https://finance.yahoo.com/quote/VEL
-MBB_Price,91.51000213623047,USD,Yahoo Finance,MBB,2026-12-10,https://finance.yahoo.com/quote/MBB
-VMBS_Price,45.29999923706055,USD,Yahoo Finance,VMBS,2026-12-10,https://finance.yahoo.com/quote/VMBS
+RKT_Price,15.539999961853027,USD,Yahoo Finance,RKT,2026-12-11,https://finance.yahoo.com/quote/RKT
+UWMC_Price,1.0399999618530273,USD,Yahoo Finance,UWMC,2026-12-11,https://finance.yahoo.com/quote/UWMC
+PFSI_Price,61.31999969482422,USD,Yahoo Finance,PFSI,2026-12-11,https://finance.yahoo.com/quote/PFSI
+LDI_Price,0.35499998927116394,USD,Yahoo Finance,LDI,2026-12-11,https://finance.yahoo.com/quote/LDI
+VEL_Price,14.84000015258789,USD,Yahoo Finance,VEL,2026-12-11,https://finance.yahoo.com/quote/VEL
+MBB_Price,91.72000122070312,USD,Yahoo Finance,MBB,2026-12-11,https://finance.yahoo.com/quote/MBB
+VMBS_Price,45.41999816894531,USD,Yahoo Finance,VMBS,2026-12-11,https://finance.yahoo.com/quote/VMBS
 RKT_StkEq,95.889,USDm,SEC EDGAR,RKT_SE,2026-09-30,https://data.sec.gov/submissions/CIK0001805526.json
 RKT_Shares,40.053477,m,SEC EDGAR,RKT_SHRS,2026-11-12,https://data.sec.gov/submissions/CIK0001805526.json
 UWMC_StkEq,1318.911,USDm,SEC EDGAR,UWMC_SE,2026-09-30,https://data.sec.gov/submissions/CIK0001783398.json
