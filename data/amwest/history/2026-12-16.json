@@ -1,7 +1,7 @@
 {
   "company_id": "amwest",
   "display_name": "AmWest Funding Corporation",
-  "refreshed_at": "2026-12-16T05:05:54Z",
+  "refreshed_at": "2026-12-16T20:21:33Z",
   "observation_count": 27,
   "observations": [
     {
@@ -24,18 +24,18 @@
     },
     {
       "name": "Rate_SOFR_ON",
-      "value": 4.14,
+      "value": 4.2,
       "unit": "%",
-      "as_of": "2026-12-14",
+      "as_of": "2026-12-15",
       "source": "FRED",
       "series_id": "SOFR",
       "url": "https://fred.stlouisfed.org/series/SOFR"
     },
     {
       "name": "Rate_SOFR_30D",
-      "value": 3.97717,
+      "value": 3.9872,
       "unit": "%",
-      "as_of": "2026-12-15",
+      "as_of": "2026-12-16",
       "source": "FRED",
       "series_id": "SOFR30DAYAVG",
       "url": "https://fred.stlouisfed.org/series/SOFR30DAYAVG"
@@ -123,63 +123,63 @@
     },
     {
       "name": "RKT_Price",
-      "value": 15.710000038146973,
+      "value": 15.600000381469727,
       "unit": "USD",
-      "as_of": "2026-12-14",
+      "as_of": "2026-12-16",
       "source": "Yahoo Finance",
       "series_id": "RKT",
       "url": "https://finance.yahoo.com/quote/RKT"
     },
     {
       "name": "UWMC_Price",
-      "value": 1.090000033378601,
+      "value": 1.0099999904632568,
       "unit": "USD",
-      "as_of": "2026-12-14",
+      "as_of": "2026-12-16",
       "source": "Yahoo Finance",
       "series_id": "UWMC",
       "url": "https://finance.yahoo.com/quote/UWMC"
     },
     {
       "name": "PFSI_Price",
-      "value": 62.20000076293945,
+      "value": 60.40999984741211,
       "unit": "USD",
-      "as_of": "2026-12-14",
+      "as_of": "2026-12-16",
       "source": "Yahoo Finance",
       "series_id": "PFSI",
       "url": "https://finance.yahoo.com/quote/PFSI"
     },
     {
       "name": "LDI_Price",
-      "value": 0.36000001430511475,
+      "value": 0.33550000190734863,
       "unit": "USD",
-      "as_of": "2026-12-14",
+      "as_of": "2026-12-16",
       "source": "Yahoo Finance",
       "series_id": "LDI",
       "url": "https://finance.yahoo.com/quote/LDI"
     },
     {
       "name": "VEL_Price",
-      "value": 14.880000114440918,
+      "value": 14.29010009765625,
       "unit": "USD",
-      "as_of": "2026-12-14",
+      "as_of": "2026-12-16",
       "source": "Yahoo Finance",
       "series_id": "VEL",
       "url": "https://finance.yahoo.com/quote/VEL"
     },
     {
       "name": "MBB_Price",
-      "value": 91.94999694824219,
+      "value": 91.7249984741211,
       "unit": "USD",
-      "as_of": "2026-12-14",
+      "as_of": "2026-12-16",
       "source": "Yahoo Finance",
       "series_id": "MBB",
       "url": "https://finance.yahoo.com/quote/MBB"
     },
     {
       "name": "VMBS_Price",
-      "value": 45.52000045776367,
+      "value": 45.452598571777344,
       "unit": "USD",
-      "as_of": "2026-12-14",
+      "as_of": "2026-12-16",
       "source": "Yahoo Finance",
       "series_id": "VMBS",
       "url": "https://finance.yahoo.com/quote/VMBS"
