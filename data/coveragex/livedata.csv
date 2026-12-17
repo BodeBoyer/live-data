@@ -1,20 +1,20 @@
 # Coverage X live data
-# Refreshed: 2026-12-16T20:21:33Z
+# Refreshed: 2026-12-17T17:15:34Z
 # Observations: 16
 name,value,unit,source,series_id,as_of,url
-Rate_10Y_UST,4.86,%,FRED,DGS10,2026-12-14,https://fred.stlouisfed.org/series/DGS10
-FedFunds_Upper,4.25,%,FRED,DFEDTARU,2026-12-16,https://fred.stlouisfed.org/series/DFEDTARU
-Spread_10Y2Y,0.17,%,FRED,T10Y2Y,2026-12-15,https://fred.stlouisfed.org/series/T10Y2Y
+Rate_10Y_UST,4.84,%,FRED,DGS10,2026-12-15,https://fred.stlouisfed.org/series/DGS10
+FedFunds_Upper,4.25,%,FRED,DFEDTARU,2026-12-17,https://fred.stlouisfed.org/series/DFEDTARU
+Spread_10Y2Y,0.19,%,FRED,T10Y2Y,2026-12-16,https://fred.stlouisfed.org/series/T10Y2Y
 AutoSales_SAAR,16.213,millions,FRED,TOTALSA,2026-11-01,https://fred.stlouisfed.org/series/TOTALSA
 CPI_UsedCarsTrucks,177.193,index,FRED,CUUR0000SETA02,2026-11-01,https://fred.stlouisfed.org/series/CUUR0000SETA02
 UMich_Sentiment,48.0,index,FRED,UMCSENT,2026-10-01,https://fred.stlouisfed.org/series/UMCSENT
 Unemp_Rate,4.0,%,FRED,UNRATE,2026-11-01,https://fred.stlouisfed.org/series/UNRATE
-Mort_30Y,7.23,%,FRED,MORTGAGE30US,2026-12-10,https://fred.stlouisfed.org/series/MORTGAGE30US
+Mort_30Y,7.15,%,FRED,MORTGAGE30US,2026-12-17,https://fred.stlouisfed.org/series/MORTGAGE30US
 Vehicle_Miles,280960.0,index,FRED,TRFVOLUSM227NFWA,2026-09-01,https://fred.stlouisfed.org/series/TRFVOLUSM227NFWA
 LightTruck_Inv,185.049,thsds,FRED,AUINSA,2026-10-01,https://fred.stlouisfed.org/series/AUINSA
 AutoLoanRate_48mo,7.47,%,FRED,TERMCBAUTO48NS,2026-08-01,https://fred.stlouisfed.org/series/TERMCBAUTO48NS
-AIZ_Price,296.3349914550781,USD,Yahoo Finance,AIZ,2026-12-16,https://finance.yahoo.com/quote/AIZ
-ALLY_Price,35.39500045776367,USD,Yahoo Finance,ALLY,2026-12-16,https://finance.yahoo.com/quote/ALLY
-KMX_Price,49.17499923706055,USD,Yahoo Finance,KMX,2026-12-16,https://finance.yahoo.com/quote/KMX
-CACC_Price,437.79998779296875,USD,Yahoo Finance,CACC,2026-12-16,https://finance.yahoo.com/quote/CACC
-COF_Price,163.4499969482422,USD,Yahoo Finance,COF,2026-12-16,https://finance.yahoo.com/quote/COF
+AIZ_Price,296.8299865722656,USD,Yahoo Finance,AIZ,2026-12-17,https://finance.yahoo.com/quote/AIZ
+ALLY_Price,35.779998779296875,USD,Yahoo Finance,ALLY,2026-12-17,https://finance.yahoo.com/quote/ALLY
+KMX_Price,57.20500183105469,USD,Yahoo Finance,KMX,2026-12-17,https://finance.yahoo.com/quote/KMX
+CACC_Price,449.2300109863281,USD,Yahoo Finance,CACC,2026-12-17,https://finance.yahoo.com/quote/CACC
+COF_Price,168.64999389648438,USD,Yahoo Finance,COF,2026-12-17,https://finance.yahoo.com/quote/COF
