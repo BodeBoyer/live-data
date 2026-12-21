@@ -1,0 +1,22 @@
+# AmWest Funding Corporation live data
+# Refreshed: 2026-12-21T20:21:21Z
+# Observations: 18
+name,value,unit,source,series_id,as_of,url
+Rate_10Y_UST,4.99,%,FRED,DGS10,2026-12-17,https://fred.stlouisfed.org/series/DGS10
+Rate_2Y_UST,4.81,%,FRED,DGS2,2026-12-17,https://fred.stlouisfed.org/series/DGS2
+Rate_SOFR_ON,4.18,%,FRED,SOFR,2026-12-18,https://fred.stlouisfed.org/series/SOFR
+Mort_30Y,7.15,%,FRED,MORTGAGE30US,2026-12-17,https://fred.stlouisfed.org/series/MORTGAGE30US
+RKT_Price,15.899999618530273,USD,Yahoo Finance,RKT,2026-12-21,https://finance.yahoo.com/quote/RKT
+UWMC_Price,1.034999966621399,USD,Yahoo Finance,UWMC,2026-12-21,https://finance.yahoo.com/quote/UWMC
+PFSI_Price,64.37999725341797,USD,Yahoo Finance,PFSI,2026-12-21,https://finance.yahoo.com/quote/PFSI
+LDI_Price,0.33480000495910645,USD,Yahoo Finance,LDI,2026-12-21,https://finance.yahoo.com/quote/LDI
+VEL_Price,15.03499984741211,USD,Yahoo Finance,VEL,2026-12-21,https://finance.yahoo.com/quote/VEL
+MBB_Price,90.67374420166016,USD,Yahoo Finance,MBB,2026-12-21,https://finance.yahoo.com/quote/MBB
+VMBS_Price,44.965599060058594,USD,Yahoo Finance,VMBS,2026-12-21,https://finance.yahoo.com/quote/VMBS
+RKT_StkEq,95.889,USDm,SEC EDGAR,RKT_SE,2026-09-30,https://data.sec.gov/submissions/CIK0001805526.json
+RKT_Shares,40.053477,m,SEC EDGAR,RKT_SHRS,2026-11-12,https://data.sec.gov/submissions/CIK0001805526.json
+UWMC_StkEq,1318.911,USDm,SEC EDGAR,UWMC_SE,2026-09-30,https://data.sec.gov/submissions/CIK0001783398.json
+UWMC_Shares,103.104205,m,SEC EDGAR,UWMC_SHRS,2021-03-18,https://data.sec.gov/submissions/CIK0001783398.json
+PFSI_StkEq,4356.583,USDm,SEC EDGAR,PFSI_SE,2026-09-30,https://data.sec.gov/submissions/CIK0001745916.json
+PFSI_Shares,51.958163,m,SEC EDGAR,PFSI_SHRS,2026-10-30,https://data.sec.gov/submissions/CIK0001745916.json
+LDI_StkEq,310.914,USDm,SEC EDGAR,LDI_SE,2026-09-30,https://data.sec.gov/submissions/CIK0001831631.json

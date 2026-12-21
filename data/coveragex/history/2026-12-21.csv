@@ -1,0 +1,13 @@
+# Coverage X live data
+# Refreshed: 2026-12-21T20:21:21Z
+# Observations: 9
+name,value,unit,source,series_id,as_of,url
+Rate_10Y_UST,4.99,%,FRED,DGS10,2026-12-17,https://fred.stlouisfed.org/series/DGS10
+Spread_10Y2Y,0.17,%,FRED,T10Y2Y,2026-12-18,https://fred.stlouisfed.org/series/T10Y2Y
+Mort_30Y,7.15,%,FRED,MORTGAGE30US,2026-12-17,https://fred.stlouisfed.org/series/MORTGAGE30US
+Vehicle_Miles,290236.0,index,FRED,TRFVOLUSM227NFWA,2026-10-01,https://fred.stlouisfed.org/series/TRFVOLUSM227NFWA
+AIZ_Price,300.739990234375,USD,Yahoo Finance,AIZ,2026-12-21,https://finance.yahoo.com/quote/AIZ
+ALLY_Price,36.72999954223633,USD,Yahoo Finance,ALLY,2026-12-21,https://finance.yahoo.com/quote/ALLY
+KMX_Price,59.209999084472656,USD,Yahoo Finance,KMX,2026-12-21,https://finance.yahoo.com/quote/KMX
+CACC_Price,451.5199890136719,USD,Yahoo Finance,CACC,2026-12-21,https://finance.yahoo.com/quote/CACC
+COF_Price,170.32000732421875,USD,Yahoo Finance,COF,2026-12-21,https://finance.yahoo.com/quote/COF
