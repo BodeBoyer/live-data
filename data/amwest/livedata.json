@@ -1,41 +1,41 @@
 {
   "company_id": "amwest",
   "display_name": "AmWest Funding Corporation",
-  "refreshed_at": "2026-12-23T17:59:55Z",
+  "refreshed_at": "2026-12-24T17:50:44Z",
   "observation_count": 27,
   "observations": [
     {
       "name": "Rate_10Y_UST",
       "value": 5.02,
       "unit": "%",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "source": "FRED",
       "series_id": "DGS10",
       "url": "https://fred.stlouisfed.org/series/DGS10"
     },
     {
       "name": "Rate_2Y_UST",
-      "value": 4.86,
+      "value": 4.85,
       "unit": "%",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "source": "FRED",
       "series_id": "DGS2",
       "url": "https://fred.stlouisfed.org/series/DGS2"
     },
     {
       "name": "Rate_SOFR_ON",
-      "value": 4.17,
+      "value": 4.19,
       "unit": "%",
-      "as_of": "2026-12-22",
+      "as_of": "2026-12-23",
       "source": "FRED",
       "series_id": "SOFR",
       "url": "https://fred.stlouisfed.org/series/SOFR"
     },
     {
       "name": "Rate_SOFR_30D",
-      "value": 4.04772,
+      "value": 4.05675,
       "unit": "%",
-      "as_of": "2026-12-23",
+      "as_of": "2026-12-24",
       "source": "FRED",
       "series_id": "SOFR30DAYAVG",
       "url": "https://fred.stlouisfed.org/series/SOFR30DAYAVG"
@@ -44,25 +44,25 @@
       "name": "Rate_FedFunds",
       "value": 4.14,
       "unit": "%",
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-22",
       "source": "FRED",
       "series_id": "DFF",
       "url": "https://fred.stlouisfed.org/series/DFF"
     },
     {
       "name": "Mort_30Y",
-      "value": 7.15,
+      "value": 7.21,
       "unit": "%",
-      "as_of": "2026-12-17",
+      "as_of": "2026-12-24",
       "source": "FRED",
       "series_id": "MORTGAGE30US",
       "url": "https://fred.stlouisfed.org/series/MORTGAGE30US"
     },
     {
       "name": "Mort_15Y",
-      "value": 6.55,
+      "value": 6.59,
       "unit": "%",
-      "as_of": "2026-12-17",
+      "as_of": "2026-12-24",
       "source": "FRED",
       "series_id": "MORTGAGE15US",
       "url": "https://fred.stlouisfed.org/series/MORTGAGE15US"
@@ -123,63 +123,63 @@
     },
     {
       "name": "RKT_Price",
-      "value": 15.28499984741211,
+      "value": 15.744999885559082,
       "unit": "USD",
-      "as_of": "2026-12-23",
+      "as_of": "2026-12-24",
       "source": "Yahoo Finance",
       "series_id": "RKT",
       "url": "https://finance.yahoo.com/quote/RKT"
     },
     {
       "name": "UWMC_Price",
-      "value": 0.9829000234603882,
+      "value": 1.0049999952316284,
       "unit": "USD",
-      "as_of": "2026-12-23",
+      "as_of": "2026-12-24",
       "source": "Yahoo Finance",
       "series_id": "UWMC",
       "url": "https://finance.yahoo.com/quote/UWMC"
     },
     {
       "name": "PFSI_Price",
-      "value": 63.40999984741211,
+      "value": 63.939998626708984,
       "unit": "USD",
-      "as_of": "2026-12-23",
+      "as_of": "2026-12-24",
       "source": "Yahoo Finance",
       "series_id": "PFSI",
       "url": "https://finance.yahoo.com/quote/PFSI"
     },
     {
       "name": "LDI_Price",
-      "value": 0.357699990272522,
+      "value": 0.33550000190734863,
       "unit": "USD",
-      "as_of": "2026-12-23",
+      "as_of": "2026-12-24",
       "source": "Yahoo Finance",
       "series_id": "LDI",
       "url": "https://finance.yahoo.com/quote/LDI"
     },
     {
       "name": "VEL_Price",
-      "value": 14.899999618530273,
+      "value": 15.085000038146973,
       "unit": "USD",
-      "as_of": "2026-12-23",
+      "as_of": "2026-12-24",
       "source": "Yahoo Finance",
       "series_id": "VEL",
       "url": "https://finance.yahoo.com/quote/VEL"
     },
     {
       "name": "MBB_Price",
-      "value": 90.7750015258789,
+      "value": 90.83219909667969,
       "unit": "USD",
-      "as_of": "2026-12-23",
+      "as_of": "2026-12-24",
       "source": "Yahoo Finance",
       "series_id": "MBB",
       "url": "https://finance.yahoo.com/quote/MBB"
     },
     {
       "name": "VMBS_Price",
-      "value": 45.019901275634766,
+      "value": 45.025001525878906,
       "unit": "USD",
-      "as_of": "2026-12-23",
+      "as_of": "2026-12-24",
       "source": "Yahoo Finance",
       "series_id": "VMBS",
       "url": "https://finance.yahoo.com/quote/VMBS"
