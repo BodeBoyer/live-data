@@ -1,7 +1,7 @@
 {
   "company_id": "amwest",
   "display_name": "AmWest Funding Corporation",
-  "refreshed_at": "2026-12-24T17:50:44Z",
+  "refreshed_at": "2026-12-25T17:52:05Z",
   "observation_count": 27,
   "observations": [
     {
@@ -123,7 +123,7 @@
     },
     {
       "name": "RKT_Price",
-      "value": 15.744999885559082,
+      "value": 15.640000343322754,
       "unit": "USD",
       "as_of": "2026-12-24",
       "source": "Yahoo Finance",
@@ -132,7 +132,7 @@
     },
     {
       "name": "UWMC_Price",
-      "value": 1.0049999952316284,
+      "value": 1.0,
       "unit": "USD",
       "as_of": "2026-12-24",
       "source": "Yahoo Finance",
@@ -141,7 +141,7 @@
     },
     {
       "name": "PFSI_Price",
-      "value": 63.939998626708984,
+      "value": 64.01000213623047,
       "unit": "USD",
       "as_of": "2026-12-24",
       "source": "Yahoo Finance",
@@ -150,7 +150,7 @@
     },
     {
       "name": "LDI_Price",
-      "value": 0.33550000190734863,
+      "value": 0.3400000035762787,
       "unit": "USD",
       "as_of": "2026-12-24",
       "source": "Yahoo Finance",
@@ -159,7 +159,7 @@
     },
     {
       "name": "VEL_Price",
-      "value": 15.085000038146973,
+      "value": 15.100000381469727,
       "unit": "USD",
       "as_of": "2026-12-24",
       "source": "Yahoo Finance",
@@ -168,7 +168,7 @@
     },
     {
       "name": "MBB_Price",
-      "value": 90.83219909667969,
+      "value": 90.8499984741211,
       "unit": "USD",
       "as_of": "2026-12-24",
       "source": "Yahoo Finance",
@@ -177,7 +177,7 @@
     },
     {
       "name": "VMBS_Price",
-      "value": 45.025001525878906,
+      "value": 45.040000915527344,
       "unit": "USD",
       "as_of": "2026-12-24",
       "source": "Yahoo Finance",

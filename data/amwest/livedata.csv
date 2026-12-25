@@ -1,5 +1,5 @@
 # AmWest Funding Corporation live data
-# Refreshed: 2026-12-24T17:50:44Z
+# Refreshed: 2026-12-25T17:52:05Z
 # Observations: 27
 name,value,unit,source,series_id,as_of,url
 Rate_10Y_UST,5.02,%,FRED,DGS10,2026-12-22,https://fred.stlouisfed.org/series/DGS10
@@ -15,13 +15,13 @@ NewHomeSales,562.0,thsds,FRED,HSN1F,2026-11-01,https://fred.stlouisfed.org/serie
 CaseShiller,346.8760409878,index,FRED,SPCS20RSA,2026-09-01,https://fred.stlouisfed.org/series/SPCS20RSA
 CPI_Headline,337.196,index,FRED,CPIAUCSL,2026-11-01,https://fred.stlouisfed.org/series/CPIAUCSL
 Unemp_Rate,4.0,%,FRED,UNRATE,2026-11-01,https://fred.stlouisfed.org/series/UNRATE
-RKT_Price,15.744999885559082,USD,Yahoo Finance,RKT,2026-12-24,https://finance.yahoo.com/quote/RKT
-UWMC_Price,1.0049999952316284,USD,Yahoo Finance,UWMC,2026-12-24,https://finance.yahoo.com/quote/UWMC
-PFSI_Price,63.939998626708984,USD,Yahoo Finance,PFSI,2026-12-24,https://finance.yahoo.com/quote/PFSI
-LDI_Price,0.33550000190734863,USD,Yahoo Finance,LDI,2026-12-24,https://finance.yahoo.com/quote/LDI
-VEL_Price,15.085000038146973,USD,Yahoo Finance,VEL,2026-12-24,https://finance.yahoo.com/quote/VEL
-MBB_Price,90.83219909667969,USD,Yahoo Finance,MBB,2026-12-24,https://finance.yahoo.com/quote/MBB
-VMBS_Price,45.025001525878906,USD,Yahoo Finance,VMBS,2026-12-24,https://finance.yahoo.com/quote/VMBS
+RKT_Price,15.640000343322754,USD,Yahoo Finance,RKT,2026-12-24,https://finance.yahoo.com/quote/RKT
+UWMC_Price,1.0,USD,Yahoo Finance,UWMC,2026-12-24,https://finance.yahoo.com/quote/UWMC
+PFSI_Price,64.01000213623047,USD,Yahoo Finance,PFSI,2026-12-24,https://finance.yahoo.com/quote/PFSI
+LDI_Price,0.3400000035762787,USD,Yahoo Finance,LDI,2026-12-24,https://finance.yahoo.com/quote/LDI
+VEL_Price,15.100000381469727,USD,Yahoo Finance,VEL,2026-12-24,https://finance.yahoo.com/quote/VEL
+MBB_Price,90.8499984741211,USD,Yahoo Finance,MBB,2026-12-24,https://finance.yahoo.com/quote/MBB
+VMBS_Price,45.040000915527344,USD,Yahoo Finance,VMBS,2026-12-24,https://finance.yahoo.com/quote/VMBS
 RKT_StkEq,95.889,USDm,SEC EDGAR,RKT_SE,2026-09-30,https://data.sec.gov/submissions/CIK0001805526.json
 RKT_Shares,40.053477,m,SEC EDGAR,RKT_SHRS,2026-11-12,https://data.sec.gov/submissions/CIK0001805526.json
 UWMC_StkEq,1318.911,USDm,SEC EDGAR,UWMC_SE,2026-09-30,https://data.sec.gov/submissions/CIK0001783398.json
