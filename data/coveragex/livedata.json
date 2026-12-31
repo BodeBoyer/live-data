@@ -1,7 +1,7 @@
 {
   "company_id": "coveragex",
   "display_name": "Coverage X",
-  "refreshed_at": "2026-12-30T23:35:04Z",
+  "refreshed_at": "2026-12-31T18:53:58Z",
   "observation_count": 16,
   "observations": [
     {
@@ -17,7 +17,7 @@
       "name": "FedFunds_Upper",
       "value": 4.25,
       "unit": "%",
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "source": "FRED",
       "series_id": "DFEDTARU",
       "url": "https://fred.stlouisfed.org/series/DFEDTARU"
@@ -69,9 +69,9 @@
     },
     {
       "name": "Mort_30Y",
-      "value": 7.21,
+      "value": 7.25,
       "unit": "%",
-      "as_of": "2026-12-24",
+      "as_of": "2026-12-31",
       "source": "FRED",
       "series_id": "MORTGAGE30US",
       "url": "https://fred.stlouisfed.org/series/MORTGAGE30US"
@@ -105,45 +105,45 @@
     },
     {
       "name": "AIZ_Price",
-      "value": 305.79998779296875,
+      "value": 302.7699890136719,
       "unit": "USD",
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "source": "Yahoo Finance",
       "series_id": "AIZ",
       "url": "https://finance.yahoo.com/quote/AIZ"
     },
     {
       "name": "ALLY_Price",
-      "value": 36.959999084472656,
+      "value": 36.51499938964844,
       "unit": "USD",
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "source": "Yahoo Finance",
       "series_id": "ALLY",
       "url": "https://finance.yahoo.com/quote/ALLY"
     },
     {
       "name": "KMX_Price",
-      "value": 57.41999816894531,
+      "value": 56.85499954223633,
       "unit": "USD",
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "source": "Yahoo Finance",
       "series_id": "KMX",
       "url": "https://finance.yahoo.com/quote/KMX"
     },
     {
       "name": "CACC_Price",
-      "value": 445.44000244140625,
+      "value": 440.9599914550781,
       "unit": "USD",
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "source": "Yahoo Finance",
       "series_id": "CACC",
       "url": "https://finance.yahoo.com/quote/CACC"
     },
     {
       "name": "COF_Price",
-      "value": 166.7899932861328,
+      "value": 165.88499450683594,
       "unit": "USD",
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "source": "Yahoo Finance",
       "series_id": "COF",
       "url": "https://finance.yahoo.com/quote/COF"
